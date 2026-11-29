@@ -51,7 +51,7 @@ Los datos de ejemplo son los del Figma. Se guardan en el navegador y se restable
 `src/environments/environment.ts` (producción) y `environment.development.ts` (desarrollo):
 
 ```ts
-apiBaseUrl: 'https://arquitech-backend-production.up.railway.app/api/v1',
+apiBaseUrl: 'https://arquitech-backend-production-295b35f5.up.railway.app/api/v1',
 useMockApi: false,  // producción: backend real; desarrollo conserva demo con true
 ```
 
