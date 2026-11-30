@@ -13,9 +13,9 @@ la información de sus obras y descargan el reporte semanal.
 
 | Herramienta | Versión | Uso |
 | --- | --- | --- |
-| Angular | 19.2 | Framework (standalone components, signals, control flow) |
-| TypeScript | 5.7 | Lenguaje |
-| Angular CDK | 19.2 | Diálogos, menús y overlays accesibles |
+| Angular | 20.3 | Framework (standalone components, signals, control flow) |
+| TypeScript | 5.9 | Lenguaje |
+| Angular CDK | 20.2 | Diálogos, menús y overlays accesibles |
 | ngx-translate | 16 | Internacionalización ES / EN |
 | Lucide | 1.0 | Íconos (el mismo set usado en el Figma) |
 | jsPDF + AutoTable | 4 / 5 | Reporte semanal en PDF (carga diferida) |
@@ -87,11 +87,13 @@ Cada contexto separa `model/` (entidades del Class Dictionary, sección 4.9.2), 
 | `/projects/:id/materials`, `/materials/movements`, `/workers`, `/tasks`, `/incidents`, `/machinery`, `/reports` | Usuarios asignados a la obra (`projectAccessGuard`). El Contratante ve todo en solo lectura. |
 | `/profile` | Usuario autenticado |
 
-## Despliegue (Netlify)
+## Despliegue (Cloudflare Workers)
 
 - **Build command:** `npm run build`
-- **Publish directory:** `dist/arquitech/browser`
-- `public/_redirects` ya incluye la regla SPA (`/* /index.html 200`).
+- **Deploy command:** `npx wrangler deploy`
+- **Assets directory:** `dist/arquitech/browser`
+- `wrangler.jsonc` configura el Worker `arquitech-frontendweb` y el manejo de rutas SPA mediante `single-page-application`.
+- La publicación de producción está disponible en https://arquitech-frontendweb.echacaliazaminaya.workers.dev/.
 
 ## Convenciones
 
