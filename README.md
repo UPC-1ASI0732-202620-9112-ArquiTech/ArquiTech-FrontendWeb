@@ -110,3 +110,7 @@ Nombres en inglés, `kebab-case` para archivos, sufijos `.component` / `.service
 - Los códigos DUPLICATE_ATTENDANCE, ATTENDANCE_NOT_FOUND y WORKER_HAS_ATTENDANCE se presentan en ES/EN.
 
 Contrato y reglas: [docs/api-contract.md](docs/api-contract.md). Tests: npm run test:ci; build: npm run build.
+
+## Entorno de producción
+
+La aplicación utiliza el Backend REST desplegado en Railway mediante HTTPS.
